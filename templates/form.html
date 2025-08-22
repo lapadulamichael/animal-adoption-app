@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Détails de l'animal</title>
+    <link rel="stylesheet" type="text/css" href="../css/style.css">
+</head>
+<body>
+<div id="bande">
+    <h1>Formulaire pour ajouter un animal</h1>
+</div>
+<div id="content">
+    <h2>Remplissez le formulaire avec les informations de l'animal!</h2>
+    <div id="form">
+        <form id="adoption-form" action="/submit-adoption" method="POST">
+            <label for="nom">Nom de l'animal:</label>
+            <input type="text" id="nom" name="nom">
+            <span id="nom-error" class="error-message"></span><br>
+            <label for="espece">Espèce de l'animal:</label>
+            <input type="text" id="espece" name="espece">
+            <span id="espece-error" class="error-message"></span><br>
+            <label for="race">Race de l'animal:</label>
+            <input type="text" id="race" name="race">
+            <span id="race-error" class="error-message"></span><br>
+            <label for="age">Âge de l'animal:</label>
+            <input type="text" id="age" name="age">
+            <span id="age-error" class="error-message"></span><br>
+            <label for="description">Description de l'animal:</label>
+            <input id="description" name="description">
+            <span id="description-error" class="error-message"></span><br>
+            <label for="courriel">Adresse courriel:</label>
+            <input type="text" id="courriel" name="courriel">
+            <span id="courriel-error" class="error-message"></span><br>
+            <fieldset>
+                <legend>Adresse de récupération de l'animal</legend>
+                <label for="adresse">Adresse civique:</label>
+                <input type="text" id="adresse" name="adresse"><br>
+                <label for="ville">Ville:</label>
+                <input type="text" id="ville" name="ville"><br>
+                <label for="cp">Code postal:</label>
+                <input type="text" id="cp" name="cp"><br>
+                <span id="adresse-group-error" class="error-message"></span>
+            </fieldset>
+            <button type="submit">Ajouter l'animal</button>
+        </form>
+    </div>
+    <br>
+    <div id="boutton">
+        <a href="{{ url_for('home') }}">Retour à l'accueil</a>
+    </div>
+</div>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

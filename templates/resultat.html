@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultat</title>
+    <link rel="stylesheet" type="text/css" href="../css/style.css">
+</head>
+<body>
+<div id="bande">
+    <h1>Recherche spécifique</h1>
+</div>
+<div id="content">
+    <h2>Résultat de votre recherche :</h2>
+    {% if animaux %}
+    <h3>{% for animal in animaux %}
+        {{ animal.nom }} - {{ animal.description }} - <a href="/animal/{{ animal['id'] }}">Lien vers sa page!</a>
+        <br><br>
+        {% endfor %}
+    </h3>
+    {% else %}
+    <p>Aucun animal trouvé...</p>
+        {% endif %}
+    <a href="{{ url_for('home') }}">Retour à l'accueil</a>
+</div>
+</body>
+</html>

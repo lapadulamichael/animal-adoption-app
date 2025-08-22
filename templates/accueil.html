@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil - Animaux à adopter</title>
+    <link rel="stylesheet" type="text/css" href="../css/style.css">
+</head>
+<body>
+<div id="bande">
+    <h1>Adoptez un animal !</h1>
+    <form id="search" action="/search" method="POST">
+        <input type="text" name="query" placeholder="(Ex: chien)" required>
+        <button type="submit">Search</button>
+    </form>
+</div>
+<div id="content">
+    <h2>Voici certains de nos animaux :</h2>
+    {% for animal in animaux %}
+    <h2><a href="/animal/{{ animal['id'] }}">{{ animal['nom'] }}</a></h2>
+    <h3>({{ animal['espece'] }}, {{ animal['age'] }} ans)</h3>
+    {% endfor %}
+    <h3><a href="{{ url_for('form') }}">Ajouter un animal à adopter</a></h3>
+</div>
+</body>
+</html>

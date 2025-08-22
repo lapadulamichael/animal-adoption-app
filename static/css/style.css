@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    background-image: url('../img/cartoon.jpg');
+    background-size: 30%;
+}
+h1 {
+    text-align: center;
+}
+#content {
+    width: 70%;
+    margin-left: 15%;
+    margin-right: 15%;
+    text-align: center;
+    background-color: #dfdfdf;
+    padding: 10px;
+    border: 1px solid black;
+    font-size: 17px;
+    background-image: url('../img/textured.png');
+}
+.error-message {
+      color: red;
+}
+#bande {
+    height: 35%;
+    background-color: #89a25a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+a:visited {
+      color: blue;
+  }
+    #bande h1 {
+        margin: 0;
+        text-align: center;
+        flex: 1;
+    }
+#search {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+#form input {
+    margin-bottom: 19px;
+}
+#form button {
+    margin: 15px;
+}
+#boutton {
+    padding-top: 15px;
+}
