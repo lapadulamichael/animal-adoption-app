@@ -64,3 +64,10 @@ Pour lancer l’application, exécuter `index.py` avec Flask.
 3. Lancer Flask :  
    ```bash
    flask run
+
+## Preview
+Accueil : ![Alt text](preview/accueil.png)
+
+Page d'un animal : ![Alt text](preview/animal_page.png)
+
+Recherche d'un animal (Ex : chien) : ![Alt text](preview/search.png)
